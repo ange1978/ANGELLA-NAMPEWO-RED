@@ -1,10 +1,10 @@
 ---
 standalone: true
-title: Home
-slug: home
-projeto: ''
+title: Red Card 2026
+slug: documental.xyz/uganda-2026
+projeto: Red Card Project
 pageSettings:
-  language: pt-BR
+  language: en
   link_pt_br: '#'
   link_en: '#'
   link_es: '#'
@@ -30,9 +30,9 @@ pageInclude: null
 modules: []
 components:
   - type: Group
-    id: main
-    shortTitle: Bem-Vindo
-    longTitle: ''
+    id: Electoral_roadblocks
+    shortTitle: roadblocks
+    longTitle: nup_raid
     description: ''
     showInMenu: false
     animations: true
@@ -40,8 +40,10 @@ components:
     customTxtColor: ''
     bgColor: Secondary
     customBgColor: ''
-    backgroundMedia: []
-    overlay: ''
+    backgroundMedia:
+      - type: backgroundVideo
+        videoSrc: /uploads/daily-monitor-update：-at-7pm-past-campaign-time-police-still-held-nup_ug-presid....mp4
+    overlay: light
     components:
       - type: Columns
         paddingTop: false
